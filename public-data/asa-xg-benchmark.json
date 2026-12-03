@@ -1,132 +1,132 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T07:43:37.677932+00:00",
+  "generated_at": "2026-12-03T07:47:01.470621+00:00",
   "source": "American Soccer Analysis public API",
   "license": "CC BY-SA 4.0",
   "attribution": "American Soccer Analysis (ASA), https://www.americansocceranalysis.com/",
   "method": "Chronological rolling last-10 team form, 540-day lookback, independent Poisson 1X2; xG and goals models use the same matches; temperature fitted only on validation.",
-  "matches_reconstructed": 1912,
-  "predictions_with_both_team_histories": 1653,
+  "matches_reconstructed": 1909,
+  "predictions_with_both_team_histories": 1649,
   "split": {
-    "train": 991,
-    "validation": 331,
-    "test": 331
+    "train": 989,
+    "validation": 330,
+    "test": 330
   },
   "temperature": {
-    "goals_only": 1.44,
-    "xg": 1.18
+    "goals_only": 1.47,
+    "xg": 1.19
   },
   "test": {
     "goals_only_raw": {
-      "accuracy": 0.534743,
-      "brier": 0.604451,
-      "log_loss": 1.009734,
-      "ece_top_class": 0.06652
+      "accuracy": 0.536364,
+      "brier": 0.604307,
+      "log_loss": 1.00929,
+      "ece_top_class": 0.069218
     },
     "xg_raw": {
-      "accuracy": 0.55287,
-      "brier": 0.603626,
-      "log_loss": 1.008638,
-      "ece_top_class": 0.10095
+      "accuracy": 0.551515,
+      "brier": 0.604549,
+      "log_loss": 1.009659,
+      "ece_top_class": 0.099261
     },
     "goals_only_calibrated": {
-      "accuracy": 0.534743,
-      "brier": 0.61536,
-      "log_loss": 1.0249,
-      "ece_top_class": 0.108172
+      "accuracy": 0.536364,
+      "brier": 0.616011,
+      "log_loss": 1.025677,
+      "ece_top_class": 0.112451
     },
     "xg_calibrated": {
-      "accuracy": 0.55287,
-      "brier": 0.609468,
-      "log_loss": 1.016488,
-      "ece_top_class": 0.119123
+      "accuracy": 0.551515,
+      "brier": 0.610509,
+      "log_loss": 1.017734,
+      "ece_top_class": 0.11834
     },
     "calibrated_delta_xg_minus_goals": {
-      "accuracy": 0.018127,
-      "brier": -0.005892,
-      "log_loss": -0.008412,
-      "ece_top_class": 0.010951
+      "accuracy": 0.015151,
+      "brier": -0.005502,
+      "log_loss": -0.007943,
+      "ece_top_class": 0.005889
     }
   },
   "double_chance": {
     "goals_only_raw": {
       "1X": {
-        "accuracy_at_0_5": 0.694864,
-        "brier": 0.202358,
-        "log_loss": 0.59324,
-        "ece": 0.065847
+        "accuracy_at_0_5": 0.7,
+        "brier": 0.201465,
+        "log_loss": 0.591394,
+        "ece": 0.066313
       },
       "X2": {
-        "accuracy_at_0_5": 0.570997,
-        "brier": 0.23595,
-        "log_loss": 0.663483,
-        "ece": 0.087262
+        "accuracy_at_0_5": 0.563636,
+        "brier": 0.237883,
+        "log_loss": 0.667435,
+        "ece": 0.092929
       },
       "12": {
-        "accuracy_at_0_5": 0.78852,
-        "brier": 0.166143,
-        "log_loss": 0.514173,
-        "ece": 0.024766
+        "accuracy_at_0_5": 0.790909,
+        "brier": 0.164959,
+        "log_loss": 0.511574,
+        "ece": 0.027086
       }
     },
     "xg_raw": {
       "1X": {
-        "accuracy_at_0_5": 0.728097,
-        "brier": 0.200529,
-        "log_loss": 0.589682,
-        "ece": 0.099647
+        "accuracy_at_0_5": 0.724242,
+        "brier": 0.200278,
+        "log_loss": 0.589107,
+        "ece": 0.095059
       },
       "X2": {
-        "accuracy_at_0_5": 0.555891,
-        "brier": 0.237229,
-        "log_loss": 0.666243,
-        "ece": 0.091611
+        "accuracy_at_0_5": 0.548485,
+        "brier": 0.239707,
+        "log_loss": 0.671649,
+        "ece": 0.092381
       },
       "12": {
-        "accuracy_at_0_5": 0.78852,
-        "brier": 0.165868,
-        "log_loss": 0.513461,
-        "ece": 0.013926
+        "accuracy_at_0_5": 0.790909,
+        "brier": 0.164564,
+        "log_loss": 0.510532,
+        "ece": 0.016237
       }
     },
     "goals_only_calibrated": {
       "1X": {
-        "accuracy_at_0_5": 0.688822,
-        "brier": 0.203846,
-        "log_loss": 0.596803,
-        "ece": 0.084526
+        "accuracy_at_0_5": 0.693939,
+        "brier": 0.202909,
+        "log_loss": 0.594903,
+        "ece": 0.079898
       },
       "X2": {
-        "accuracy_at_0_5": 0.546828,
-        "brier": 0.242886,
-        "log_loss": 0.677741,
-        "ece": 0.105825
+        "accuracy_at_0_5": 0.539394,
+        "brier": 0.245386,
+        "log_loss": 0.682898,
+        "ece": 0.113087
       },
       "12": {
-        "accuracy_at_0_5": 0.78852,
-        "brier": 0.168628,
-        "log_loss": 0.520989,
-        "ece": 0.064056
+        "accuracy_at_0_5": 0.790909,
+        "brier": 0.167716,
+        "log_loss": 0.519097,
+        "ece": 0.070125
       }
     },
     "xg_calibrated": {
       "1X": {
-        "accuracy_at_0_5": 0.70997,
-        "brier": 0.202031,
-        "log_loss": 0.593099,
-        "ece": 0.079389
+        "accuracy_at_0_5": 0.706061,
+        "brier": 0.201623,
+        "log_loss": 0.592232,
+        "ece": 0.076439
       },
       "X2": {
-        "accuracy_at_0_5": 0.543807,
-        "brier": 0.240776,
-        "log_loss": 0.673542,
-        "ece": 0.104992
+        "accuracy_at_0_5": 0.533333,
+        "brier": 0.243406,
+        "log_loss": 0.679177,
+        "ece": 0.104646
       },
       "12": {
-        "accuracy_at_0_5": 0.78852,
-        "brier": 0.166661,
-        "log_loss": 0.515759,
-        "ece": 0.029123
+        "accuracy_at_0_5": 0.790909,
+        "brier": 0.16548,
+        "log_loss": 0.513175,
+        "ece": 0.032171
       }
     }
   }
